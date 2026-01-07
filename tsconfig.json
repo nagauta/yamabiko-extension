@@ -9,8 +9,7 @@
     "esModuleInterop": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
-    "jsx": "react-jsx",
-    "types": ["@raycast/api"]
+    "jsx": "react-jsx"
   },
   "include": ["src/**/*", "package.json"]
 }

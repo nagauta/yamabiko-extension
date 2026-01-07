@@ -8,9 +8,9 @@
     "license": "MIT",
     "commands": [
         {
-            "name": "index",
-            "title": "Hello World",
-            "description": "A simple hello world command",
+            "name": "check-microphone",
+            "title": "Check Microphone",
+            "description": "Real-time microphone input monitor with delay loopback",
             "mode": "view"
         }
     ],
