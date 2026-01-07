@@ -12,6 +12,12 @@
             "title": "Check Microphone",
             "description": "Real-time microphone input monitor with delay loopback",
             "mode": "view"
+        },
+        {
+            "name": "toggle-yamabiko",
+            "title": "Toggle Yamabiko",
+            "description": "Start/Stop Yamabiko with one click",
+            "mode": "no-view"
         }
     ],
     "dependencies": {
